@@ -1,0 +1,33 @@
+Welcome to the PTA-Sanity-Website wiki!
+
+## Tech Stack
+* [Nuxt](https://nuxt.com/): Vue.js framework for building web applications with server-side rendering, static site generation, and built-in routing
+* [Tailwind CSS](https://tailwindcss.com/): CSS framework for fast and consistent UI development
+* [GSAP](https://gsap.com/): animation library for smooth transitions & animations
+* [Sanity CMS](https://www.sanity.io/docs): headless content management system (CMS) for structured data and live editing
+
+## Getting Started
+### Website
+1. Clone the repo
+2. `cd pta`
+3. `npm i`
+4. `npm run dev`
+5. The localhost server should now be running on localhost:3000/
+### Sanity Studio
+1. Once inside the repo, `cd pta`
+2. `cd studio`
+3. `npm i`
+4. `npm run dev`
+5. The Sanity Studio will always be locally hosted on localhost:3333/
+*You may need to log into your Sanity account, which you will create on the Sanity website directly at [https://accounts.sanity.io/signup](https://accounts.sanity.io/signup). You can log into your account in the terminal using `sanity login`
+
+## Content Management with Sanity
+* Use the Sanity Studio to add or update content
+* Content types are defined in studio/schemas/. Make and edit all Sanity fields here
+* Real-time content updates are supported via GROQ queries, though some waiting time may be required (upwards of 30-60 seconds)
+
+## Development Tips
+* Run frontend and Sanity studio in separate terminals for a better workflow
+* Use Tailwind’s responsive utilities (sm:, md:, lg:) to create mobile friendly designs
+* Organize GSAP timelines for more complex sequences
+
