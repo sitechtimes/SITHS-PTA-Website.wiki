@@ -18,7 +18,7 @@ Welcome to the PTA-Sanity-Website wiki!
 2. `cd studio`
 3. `npm i`
 4. `npm run dev`
-5. The Sanity Studio will always be locally hosted on localhost:3333/
+5. The Sanity Studio will always be locally hosted on localhost:3333/ \
 *You may need to log into your Sanity account, which you will create on the Sanity website directly at [https://accounts.sanity.io/signup](https://accounts.sanity.io/signup). You can log into your account in the terminal using `sanity login`
 
 ## Content Management with Sanity
