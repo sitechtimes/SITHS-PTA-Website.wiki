@@ -14,7 +14,7 @@ Welcome to the PTA-Sanity-Website wiki!
 4. `npm run dev`
 5. The localhost server should now be running on localhost:3000/
 ### Sanity Studio
-1. Once inside the repo, `cd pta`
+1. In a new terminal, `cd pta`
 2. `cd studio`
 3. `npm i`
 4. `npm run dev`
@@ -24,10 +24,10 @@ Welcome to the PTA-Sanity-Website wiki!
 ## Content Management with Sanity
 * Use the Sanity Studio to add or update content
 * Content types are defined in studio/schemas/. Make and edit all Sanity fields here
-* Real-time content updates are supported via GROQ queries, though some waiting time may be required (upwards of 30-60 seconds)
+* Content updates are supported via GROQ queries, though some waiting time may be required (upwards of 30-60 seconds)
 
 ## Development Tips
-* Run frontend and Sanity studio in separate terminals for a better workflow
+* Run frontend and Sanity studio in separate terminals, and open a third terminal if you want to test packages
 * Use Tailwind’s responsive utilities (sm:, md:, lg:) to create mobile friendly designs
 * Organize GSAP timelines for more complex sequences
 
