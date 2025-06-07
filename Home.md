@@ -26,7 +26,7 @@ GOOGLE_CALENDAR_ID=
 GOOGLE_CLIENT_EMAIL=
 GOOGLE_PRIVATE_KEY=
 ```
-Ask someone for the specific values
+Ask someone for the specific values since these are meant to be hidden
 ## Content Management with Sanity
 * Use the Sanity Studio to add or update content
 * Content types are defined in studio/schemas/. Make and edit all Sanity fields here
