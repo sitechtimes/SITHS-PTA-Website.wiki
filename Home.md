@@ -21,9 +21,12 @@ Welcome to the PTA-Sanity-Website wiki!
 5. The Sanity Studio will always be locally hosted on localhost:3333/ \
 *You may need to log into your Sanity account, in which you will create on the Sanity website directly at [https://accounts.sanity.io/signup](https://accounts.sanity.io/signup). To edit on Sanity Studio, you will also need DB access from an administrator (ask someone on the team or Whalen)
 6. Create a .env file in the pta directory, and add these values:
-**GOOGLE_CALENDAR_ID=
+
+```
+GOOGLE_CALENDAR_ID=
 GOOGLE_CLIENT_EMAIL=
-GOOGLE_PRIVATE_KEY=**
+GOOGLE_PRIVATE_KEY=
+```
 ## Content Management with Sanity
 * Use the Sanity Studio to add or update content
 * Content types are defined in studio/schemas/. Make and edit all Sanity fields here
