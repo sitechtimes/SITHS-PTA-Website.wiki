@@ -27,6 +27,7 @@ GOOGLE_CLIENT_EMAIL=
 GOOGLE_PRIVATE_KEY=
 ```
 Ask someone for the specific values since these are meant to be hidden
+
 ## Content Management with Sanity
 * Use the Sanity Studio to add or update content
 * Content types are defined in studio/schemas/. Make and edit all Sanity fields here
@@ -36,4 +37,5 @@ Ask someone for the specific values since these are meant to be hidden
 * Run frontend and Sanity studio in separate terminals, and open a third terminal if you want to test packages
 * Use Tailwind’s responsive utilities (sm:, md:, lg:) to create mobile friendly designs
 * Organize GSAP timelines for more complex sequences
+* **WHEN DEBUGGING CALENDAR WEBHOOK STUFF USE THIS: ```https://api.sanity.io/v2021-10-04/hooks/projects/o006ti7s/wPfqnkiRRPo4FB14/attempts```***
 
